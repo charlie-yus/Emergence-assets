@@ -17,7 +17,7 @@ Shared assets for the [Emergence](https://github.com/charlie-yus/Emergence) thes
 | `skills/` | 给 AI 的 Skills，`skills/README.md` 列出哪一步、哪条路线用哪个 | 每一步开始前查一下对照表 |
 | `skills/wuhan-college-thesis-latex/` | 学校文经管类本科论文 LaTeX 模板（也是一个 Skill）：`assets/template/` 里是可直接编译的示例，`references/` 里是规范与取值依据 | 第 12 步，选 LaTeX 排版时 |
 | `word-tools/` | Word 版面规则和留白修复脚本 | 第 12 步，选 Word 排版时 |
-| `tools/check_numbers.py` | 数字核对：正文里每个带小数的数字，都要能在结果表（CSV）里找到 | 第 9、13、16 步，实证路线 |
+| `tools/` | 论文质检 CI（`check_numbers.py` / `check_numbers_ci.py` / `table_gen.py` / 双语 `prose_lint.py`）、文本防假零与盲审信度（`corpus_integrity.py` / `sampling.py` / `reliability.py`）、PAP 模板与 R 计量模板（`econ_templates/`），详见 `tools/README.md` | 第 4、7、8、9、11、13、16 步 |
 
 ## 用 LaTeX 模板
 
